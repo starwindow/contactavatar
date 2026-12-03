@@ -1,0 +1,9 @@
+Package: com.yg.contactvip
+Name: YGContactVIP
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: contactavatar 1.1.1 VIP unlock (rootless)
+Maintainer: yg
+Author: yg
+Section: Tweaks
+Depends: mobilesubstrate
